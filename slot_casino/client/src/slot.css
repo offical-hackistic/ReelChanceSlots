@@ -1,0 +1,4 @@
+.reels { display: flex; justify-content: center; margin: 20px; }
+.reel { font-size: 50px; margin: 0 20px; transition: transform 1s; }
+.spinning .reel { animation: spin 1s infinite linear; }
+@keyframes spin { 0% { transform: translateY(0); } 100% { transform: translateY(-50px); } }
